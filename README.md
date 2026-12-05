@@ -7,6 +7,7 @@
 测试效果：https://www.bilibili.com/video/BV1MhhG68EBH/?vd_source=86926e418c83af75f6850b5546388a79
 
 增加  汉风工笔绘画视频skill: https://github.com/liangdabiao/han-gongbi-seedance-storyboard
+
 ---
 
 ## 我能用它做什么？
